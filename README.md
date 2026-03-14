@@ -267,28 +267,6 @@ TonTrustGuard/
 
 ---
 
-## 📌 Environment Variables (Optional)
-
-Create a `.env` file for local testing:
-
-```env
-BOT_TOKEN=8626516705:AAEr_HYxAQCfXxs7wz09FI36e0KLitwhQBs
-TON_API=https://tonapi.io/v2
-```
-
-Then update `config.py` to load from `.env`:
-
-```python
-from dotenv import load_dotenv
-import os
-
-load_dotenv()
-BOT_TOKEN = os.getenv("BOT_TOKEN")
-TON_API = os.getenv("TON_API")
-```
-
----
-
 ## 🚨 Error Handling
 
 The bot gracefully handles:
