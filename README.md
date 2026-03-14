@@ -361,3 +361,7 @@ Created for the TON ecosystem security initiative.
 ---
 
 **🛡️ Stay Safe in the TON Ecosystem!**
+
+contact@
+ciphergaming472@gmail.com
+instagram: @anonymous_0712
